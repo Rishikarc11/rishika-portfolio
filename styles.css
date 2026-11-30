@@ -777,3 +777,20 @@ mark.todo{background:#FFE98A;color:#3A3000;padding:1px 5px;border-radius:4px;fon
 
 /* Concept cards: one-line summary */
 .concept-summary{font-size:.88rem;line-height:1.55;color:var(--ink-muted);margin-bottom:16px;}
+
+/* Case study: short version (problem, insight, solution, contribution) */
+.cs-short{
+  margin-top:26px;padding:22px 24px 24px;border-radius:14px;
+  background:var(--white);border:1px solid var(--border-soft);
+}
+.cs-short-label{
+  font-family:var(--font-mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--burnt-orange);margin-bottom:16px;
+}
+.cs-short-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 28px;}
+.cs-short-grid h3{font-size:.95rem;font-weight:700;color:var(--plum-charcoal);margin-bottom:6px;}
+.cs-short-grid p{font-size:.92rem;line-height:1.55;color:var(--ink-muted);margin:0;}
+@media(max-width:700px){
+  .cs-short{padding:18px 18px 20px;}
+  .cs-short-grid{grid-template-columns:1fr;gap:16px;}
+}

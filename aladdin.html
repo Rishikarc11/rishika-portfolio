@@ -52,6 +52,16 @@
           <div><dt>Surfaces</dt><dd>iOS app and responsive web, same flow on both</dd></div>
           <div><dt>Status</dt><dd>Version 1 designed to handoff, dev-ready. Dropped before launch when the company wound down.</dd></div>
         </dl>
+
+        <section class="cs-short" aria-label="The short version">
+          <p class="cs-short-label">The short version</p>
+          <div class="cs-short-grid">
+            <div><h3>Problem</h3><p>Planning an international trip means juggling separate tools for flights, hotels, visas and itineraries. Visa eligibility is the hardest part to understand, and most planners never mention it.</p></div>
+            <div><h3>Insight</h3><p>None of the planners we studied treat the passport as an input. And chat is good for intent, bad for comparison.</p></div>
+            <div><h3>Solution</h3><p>One platform for visa guidance, flights, stays and AI trip planning. Genie checks the visa before it builds anything, keeps every choice editable, and ends in one trip booked together.</p></div>
+            <div><h3>My contribution</h3><p>End to end: research, competitor analysis, information architecture, wireframes, high-fidelity UI, prototype, design system, usability testing and developer handoff, with regular stakeholder meetings.</p></div>
+          </div>
+        </section>
       </div>
 
       <figure class="cs-figure cs-figure--hero">
@@ -69,48 +79,12 @@
     <section class="cs-section" id="problem">
       <div class="cs-wrap">
         <h2 class="cs-h2"><span class="cs-num">01</span>The problem</h2>
-        <p>AI trip planners are good at generating a dreamy itinerary and quiet about whether you're allowed to take it. For an Indian passport holder, or anyone outside the visa-free club, the first question isn't "Tokyo or Kyoto?" but "can I get in, and how long will that take?" Most planners never ask. The user finds out after they've fallen in love with the plan.</p>
-        <p>Aladdin's brief was an AI-first travel app where Genie takes you from a one-line request to a booked trip: destinations, stays, transport between cities, day-by-day experiences, flights and payment. I designed the Genie flow across iOS and web, plus the surrounding app.</p>
+        <p>Aladdin's brief was an AI-first travel app where Genie takes you from a one-line request to a booked trip: destinations, stays, transport, day-by-day experiences, flights and payment. I designed the Genie flow across iOS and web, plus the surrounding app.</p>
 
         <aside class="cs-callout">
           <h3>The gap we chose</h3>
-          <p>Layla and the other AI planners we studied all do the same thing well: chat in, itinerary out, hotels and flights attached. None treat the traveller's passport as an input. Genie asks for your country of residence and where you are now, lets you upload your passport and visas, and uses that to decide what to suggest and what to warn you about.</p>
+          <p>The AI planners we studied all do the same thing well: chat in, itinerary out, hotels and flights attached. None treat the traveller's passport as an input. Genie asks for your country of residence and where you are now, lets you upload your passport and visas, and uses that to decide what to suggest and what to warn you about.</p>
         </aside>
-      </div>
-    </section>
-
-    <!-- ================= WHAT I DESIGNED ================= -->
-    <section class="cs-section" id="designed">
-      <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">02</span>What I designed</h2>
-        <div class="cs-grid-3">
-          <div class="cs-card">
-            <h3>Conversation</h3>
-            <ul>
-              <li>Clarifying questions with tap-to-answer chips</li>
-              <li>Visa check and guidance card before any itinerary</li>
-              <li>Thinking states, edit and regenerate</li>
-              <li>Chat and Trip as two views of one plan</li>
-            </ul>
-          </div>
-          <div class="cs-card">
-            <h3>Trip builder</h3>
-            <ul>
-              <li>Destinations with Relaxed, Balanced, Fast pacing</li>
-              <li>Stays per leg, routes with transport per hop</li>
-              <li>Day-by-day itinerary with swap, remove, add</li>
-              <li>Route map, download and share</li>
-            </ul>
-          </div>
-          <div class="cs-card">
-            <h3>Booking and web</h3>
-            <ul>
-              <li>Flights, stays, payment, confirmation, ticket</li>
-              <li>Web as three panes: chat, plan, map</li>
-              <li>Guided search across the product</li>
-            </ul>
-          </div>
-        </div>
       </div>
       <figure class="cs-figure">
         <img src="work/aladdin/ia.png" alt="Aladdin information architecture: splash and onboarding collect passport, residence country and existing visas before Home; from Home, seven branches for Trips, Home and Discover, Genie, Visa Hub, Bookings, Profile and Settings, and group chat marked coming soon" loading="lazy" />
@@ -121,43 +95,34 @@
     <!-- ================= DECISION 1 ================= -->
     <section class="cs-section" id="decision-1">
       <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">03</span>Visa before itinerary</h2>
-        <p>The obvious flow is to generate the trip and mention the visa at the end. It demos beautifully and sets people up to be disappointed. I flipped it. When a destination needs a visa the user doesn't hold, Genie says so before it builds anything, with two chips: "Yes, it's valid" or "No, I don't have one".</p>
-        <p>If the answer is no, Genie still plans the full trip and drops a visa card into the conversation: processing time, maximum stay, passport validity, fee, and a Start Application button to the official centre. It also does the date maths, "On track for Jan 5. Apply by Dec 12", and offers to slot that deadline into the trip. Uploading a passport works the other way too: Genie unlocks the visa-free destinations for that passport.</p>
-        <p class="cs-alt"><strong>Rejected:</strong> a visa badge on the destination card linking to a help page. Accurate, but it treats the hardest step of the trip as a footnote.</p>
+        <h2 class="cs-h2"><span class="cs-num">02</span>Visa before itinerary</h2>
+        <p>The obvious flow is to generate the trip and mention the visa at the end. It demos beautifully and sets people up to be disappointed. I flipped it. When a destination needs a visa the user doesn't hold, Genie says so before it builds anything.</p>
+        <p>It still plans the full trip, and drops a visa card into the conversation with processing time, fee and the date maths: "On track for Jan 5. Apply by Dec 12". Upload a passport and Genie unlocks the visa-free destinations for it instead.</p>
       </div>
     </section>
 
     <!-- ================= DECISION 2 ================= -->
     <section class="cs-section" id="decision-2">
       <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">04</span>Chat asks, cards do the heavy lifting</h2>
-        <p>Chat is great for intent and terrible for comparison. Nobody wants to pick six cities out of a paragraph. So Genie asks only what it needs, where from, who's coming, what's your vibe, with chips so each answer is one tap. Then it hands off to a card: "Top destinations for your trip. Open."</p>
-        <p>The card opens a purpose-built screen: destination cards with photos, dates and price, a pace toggle that re-routes the trip, and a Generate Trip button that returns to the conversation with the choice recorded as a message. The same pattern repeats for stays, routes, experiences and booking. It keeps the model's job narrow: Genie suggests and explains, the user chooses in an interface built for choosing.</p>
+        <h2 class="cs-h2"><span class="cs-num">03</span>Chat asks, cards do the heavy lifting</h2>
+        <p>Chat is great for intent and terrible for comparison. Nobody wants to pick six cities out of a paragraph. So Genie asks only what it needs, with chips so each answer is one tap, then hands off to a card that opens a screen built for choosing: destinations, stays, routes, experiences. Genie suggests and explains. The user chooses.</p>
       </div>
     </section>
 
     <!-- ================= DECISION 3 ================= -->
     <section class="cs-section" id="decision-3">
       <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">05</span>Nothing Genie generates is locked</h2>
-        <p>Trust in an AI planner comes from being able to overrule it cheaply. If changing one hotel means regenerating the whole trip, people stop trusting the trip. So every layer is editable in place.</p>
-        <ul class="cs-list">
-          <li><strong>Destinations:</strong> select or deselect any stop, or switch the pace.</li>
-          <li><strong>Routes:</strong> each leg shows its transport, duration and price. Swap plane for train or reorder.</li>
-          <li><strong>Stays:</strong> every leg can be removed or re-dated.</li>
-          <li><strong>Experiences:</strong> swap, remove, or add with search by food, nightlife or culture.</li>
-          <li><strong>Dates:</strong> change them in chat and Genie regenerates with everything else preserved.</li>
-        </ul>
+        <h2 class="cs-h2"><span class="cs-num">04</span>Nothing Genie generates is locked</h2>
+        <p>Trust in an AI planner comes from being able to overrule it cheaply. If changing one hotel means regenerating the whole trip, people stop trusting the trip. So every layer is editable in place: destinations and pace, transport per leg, stays, experiences and dates, with everything else preserved.</p>
       </div>
     </section>
 
     <!-- ================= THE FINISHED TRIP ================= -->
     <section class="cs-section" id="trip">
       <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">06</span>The finished trip is one bookable object</h2>
-        <p>Genie builds the trip as a single structured plan, city by city: arrival, transfer, stay, the day's experiences, local transfers. Every item keeps its swap and remove controls. At the bottom sits one button, Book this Trip, and flights, stays and transfers are booked together. Download and share live in the header so the plan can reach the people travelling with you.</p>
-        <p class="cs-alt"><strong>Why one object:</strong> a list of separate bookings means re-checking five things after every change. One trip means a date change ripples through everything and the user confirms once.</p>
+        <h2 class="cs-h2"><span class="cs-num">05</span>The finished trip is one bookable object</h2>
+        <p>Genie builds the trip as a single structured plan, city by city, and every item keeps its swap and remove controls. One button at the bottom, Book this Trip, books flights, stays and transfers together.</p>
+        <p class="cs-alt"><strong>From usability testing:</strong> booking the whole Genie-generated trip in one step was added after testing. A list of separate bookings means re-checking five things after every change. One trip means the user confirms once.</p>
       </div>
       <figure class="cs-figure cs-figure--wide">
         <div class="cs-trip cs-trip--3">
@@ -178,11 +143,11 @@
     <!-- ================= CRAFT ================= -->
     <section class="cs-section" id="craft">
       <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">07</span>Craft and system</h2>
+        <h2 class="cs-h2"><span class="cs-num">06</span>Craft and system</h2>
         <ul class="cs-list">
-          <li><strong>Genie has a voice.</strong> Warm and a little playful ("Japan for 15 days? Now we're talking"), direct when it matters ("Before I build it, Japan needs a tourist visa"). The tone was designed, not left for copy later.</li>
-          <li><strong>One system, two platforms.</strong> iOS and web share components, colour and type. On web the cards expand into panes instead of sheets, so nothing has to be relearned.</li>
-          <li><strong>Guided search, from client feedback.</strong> The client's two notes on the first version were the colour palette and UI polish, and the search bar. Search became guided: type a country and it offers Plan with Genie, Book flights and stays, Visa guidance, or ask Genie anything. One box becomes the front door to the product.</li>
+          <li><strong>Genie has a voice.</strong> Warm and a little playful, direct when it matters: "Before I build it, Japan needs a tourist visa".</li>
+          <li><strong>One system, two platforms.</strong> iOS and web share components, colour and type. On web the cards expand into panes instead of sheets.</li>
+          <li><strong>Guided search, from client feedback.</strong> Type a country and search offers Plan with Genie, Book flights and stays, or Visa guidance. One box becomes the front door to the product.</li>
         </ul>
       </div>
       <figure class="cs-figure cs-figure--small">
@@ -194,7 +159,7 @@
     <!-- ================= OUTCOME ================= -->
     <section class="cs-section" id="outcome">
       <div class="cs-wrap">
-        <h2 class="cs-h2"><span class="cs-num">08</span>Outcome</h2>
+        <h2 class="cs-h2"><span class="cs-num">07</span>Outcome</h2>
         <p>Version 1 of Genie reached dev-ready on iOS and web, with a clickable prototype of the chat-to-booking flow and annotated handoff. Client feedback came on two things, colour and UI polish and the search bar, both addressed. The project was dropped before launch when the company wound down.</p>
         <h3 class="cs-h3">What I'd have measured</h3>
         <ul class="cs-list">
