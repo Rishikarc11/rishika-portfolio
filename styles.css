@@ -1,5 +1,5 @@
 /* ==========================================================================
-   RISHIKA CHOUDHARY — PORTFOLIO
+   RISHIKA CHOUDHARY - PORTFOLIO
    Warm Editorial Design System + Multi-Page SPA Layout
    ========================================================================== */
 
@@ -381,7 +381,7 @@ button:focus-visible{outline:2px solid var(--burnt-orange);outline-offset:3px;bo
 .project-behance-link svg{transition:transform var(--fast) var(--ease);}
 
 /* ==========================================================================
-   WORK PAGE — EXPERIENCE
+   WORK PAGE - EXPERIENCE
    ========================================================================== */
 .experience-list{display:flex;flex-direction:column;gap:16px;margin-bottom:28px;}
 

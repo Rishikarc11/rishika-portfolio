@@ -1,4 +1,4 @@
-// Rishika Choudhary Portfolio — Multi-page hash router + Mobile drawer + Discord copy
+// Rishika Choudhary Portfolio - Multi-page hash router + Mobile drawer + Discord copy
 
 (function () {
   'use strict';
@@ -8,10 +8,10 @@
      Maps hash → page div id + nav data-route value + document title
      =================================================================== */
   const ROUTES = {
-    'home':     { pageId: 'page-home',     title: 'Rishika Choudhary — UI/UX & Product Designer' },
-    'projects': { pageId: 'page-projects', title: 'Projects — Rishika Choudhary' },
-    'work':     { pageId: 'page-work',     title: 'Experience — Rishika Choudhary' },
-    'contact':  { pageId: 'page-contact',  title: 'Contact — Rishika Choudhary' },
+    'home':     { pageId: 'page-home',     title: 'Rishika Choudhary | UI/UX & Product Designer' },
+    'projects': { pageId: 'page-projects', title: 'Projects | Rishika Choudhary' },
+    'work':     { pageId: 'page-work',     title: 'Experience | Rishika Choudhary' },
+    'contact':  { pageId: 'page-contact',  title: 'Contact | Rishika Choudhary' },
   };
   const DEFAULT_ROUTE = 'home';
 
